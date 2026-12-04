@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hakko&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 94, Total Contributions: 5208, Total Commits  : 4886, Total PRs: 93, Total Issues: 59, Contributed to (last year): 50</desc>
+        <desc id="descId">Total Stars Earned: 94, Total Contributions: 5209, Total Commits  : 4887, Total PRs: 93, Total Issues: 59, Contributed to (last year): 50</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 82.81109193284303;
+        stroke-dashoffset: 82.81011034085432;
       }
     }
   
